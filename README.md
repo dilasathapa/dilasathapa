@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋 I'm Dilasa Thapa</h1>
 
 
-#### This is ME, Dilasa Thapa, from Uttarakhand, having a passion for web development. With expertise in HTML, CSS, JavaScript, ES6+, React, Nextjs, Nodejs, MongoDB, SQL, JAVA and experienced in solving more than 200+ DSA problems. Strong problem-solving and analytical skills, combined with ability to work well in a team, making a valuable asset to any web development team.
+#### This is me, Dilasa Thapa, from Uttarakhand, having a passion for web development. With expertise in HTML, CSS, JavaScript, ES6+, React, Nextjs, Nodejs, MongoDB, SQL, AI, JAVA and experienced in solving more than 200+ DSA problems. Strong problem-solving and analytical skills, combined with ability to work well in a team, making a valuable asset to any web development team.
 
 🌱 **I’m currently learning :** Full Stack Development  (Flutter and Django) and Python
 
